@@ -23,13 +23,13 @@ public class Order {
     @NotNull(message = "order type required")
     private OrderType orderType;
 
-    @NotBlank(message = "user id required")
+    @NotBlank(message = "stock id required")
     private String stockId;
 
-    @NotBlank(message = "user id required")
+    @NotBlank(message = "quantity required")
     private String quantity;
 
-    @NotNull(message = "order type required")
+    @NotNull(message = "price required")
     private double price;
 
     @Builder.Default

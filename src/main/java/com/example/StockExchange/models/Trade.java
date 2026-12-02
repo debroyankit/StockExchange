@@ -1,6 +1,5 @@
 package com.example.StockExchange.models;
 
-import java.time.LocalDateTime;
 import java.util.UUID;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
@@ -17,18 +16,18 @@ public class Trade {
     @Builder.Default
     private String orderId = UUID.randomUUID().toString();
 
-    @NotBlank(message = "user id required")
+    @NotBlank(message = "buyer order id required")
     private String buyerOrderId;
 
-    @NotBlank(message = "user id required")
+    @NotBlank(message = "seller order id required")
     private String sellerOrderId;
     
-    @NotBlank(message = "user id required")
+    @NotBlank(message = "stock id required")
     private String stockId;
 
-    @NotNull (message = "user id required")
+    @NotNull (message = "quantity required")
     private double quantity;
 
-    @NotNull (message = "user id required")
+    @NotNull (message = "price required")
     private double price;
 }
