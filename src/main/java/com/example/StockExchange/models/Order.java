@@ -22,6 +22,7 @@ public class Order {
 
     @NotNull(message = "order type required")
     private OrderType orderType;
+    
 
     @NotBlank(message = "stock id required")
     private String stockId;

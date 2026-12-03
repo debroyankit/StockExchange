@@ -14,7 +14,7 @@ import lombok.NoArgsConstructor;
 @Data 
 public class Trade {
     @Builder.Default
-    private String orderId = UUID.randomUUID().toString();
+    private String tradeId = UUID.randomUUID().toString();
 
     @NotBlank(message = "buyer order id required")
     private String buyerOrderId;
